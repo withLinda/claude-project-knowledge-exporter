@@ -48,7 +48,7 @@ You need a modern Chrome, Edge, Firefox, or Safari browser, an active Claude log
 5. Enter `1`, `2`, or `3` to choose an export type.
 6. If asked, allow multiple downloads from `claude.ai`. Your files will appear in the Downloads folder.
 
-If dragging does not work, right-click the installer button and choose **Add to Bookmarks** or **Bookmark This Link**.
+If dragging does not work, click **Copy bookmarklet code** on the installer. Create a new bookmark (or bookmark the installer page and edit it), then paste the copied code into the bookmark's URL or address field.
 
 <p align="center">
   <img src="screenshots/choose_export_type.png" alt="Choose consolidated, individual, or complete export" width="48%">
